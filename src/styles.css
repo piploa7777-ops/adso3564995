@@ -5,6 +5,61 @@
 body {
  background: linear-gradient(to top, #738678, #2c332e);
 
+ &.js{
+    background: linear-gradient(to top, #f0db4f, #0c0715);
+    background-attachment: fixed;
+    color: #f0db4faa;
+    
+    main {
+    header.mmenu{
+        h1{
+            border-bottom: 2px solid #f0db4faa;
+        }
+        img{
+            border: 4px solid #f0db4faa; 
+      }
+      h3{
+        font-weight: 300;
+      }
+      ol, ul{
+        color: #fff9;
+        text-align: left;
+      }
+    } 
+
+    menu.mmenu{
+        a:is(:link, :visited){
+            &:hover{
+                background-color: #f0db4f;
+                aside {
+                    h4{
+                        color: #0009;
+                    }
+                }
+            }
+
+            span {
+                background-color: #f0db4f;
+                height: 50px;
+                font-size: 1.4rem;
+                width: 50px;
+                color: #0009;
+            }
+            aside{
+                h4{
+                    font-size: 1.2rem;
+                }
+            }
+        }
+    }
+    section{
+        p, ul, ol{
+            color:#fff9;
+        }
+    }
+  }
+}
+
  &.css{
     background: linear-gradient(to top, #663399, #0c0715);
     background-attachment: fixed;
