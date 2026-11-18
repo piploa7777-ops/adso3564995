@@ -6,20 +6,91 @@
     <title>45-challenge-grid</title>
     <link rel="stylesheet" href="../src/styles.css">
     <style>
-        section{
-            h3{
-                display: none;
-            }
-
+       section{
+        div{
+            height: 360px;
+            width: 360px;
+            justify-content: center;
             display: grid;
-            grid-template-columns: 120px 1fr ;
-            grid-template-rows: auto;
-            div{
-                width: 105px;
-                height: 105px;
-                border: 2px solid red;
-            }
+            grid-gap: 0.5rem;
+            grid-template-columns: 110px 110px 110px;
+            grid-template-rows: 110px 110px 110px;
+            grid-template-areas: "a b c"
+                                 "d b e"
+                                 "f f g";
+            
+        img{
+            width: 100%;
+            height: 100%;
+            border-radius: 5px;
+            border: 1px solid #fff;
+            object-fit: cover;
+             
         }
+        .shenlong{
+            grid-area: a;
+        }
+        .Vegeta{
+            grid-area: b;
+        }
+        .logo_goku{
+            grid-area: c;
+        }
+        .esferas{
+            grid-area: d;
+        }
+        .goku{
+            grid-area: e;
+        }
+        .goku_rojo{
+            grid-area: f;
+        }
+        .ultraInstinto{
+            grid-area: g;
+        }
+       }
+       div.imgs{
+            height: 360px;
+            width: 360px;
+            justify-content: center;
+            display: grid;
+            grid-gap: 0.5rem;
+            grid-template-columns: 80px 80px 80px 80px;
+            grid-template-rows: 80px 80px 80px;
+            grid-template-areas: "uno uno dos tres"
+                                 "uno uno cuatro cuatro"
+                                 "cinco seis cuatro cuatro";
+            
+        img{
+            width: 100%;
+            height: 100%;
+            border-radius: 5px;
+            border: 1px solid #fff;
+            object-fit: cover;
+             
+        }
+        .img1{
+            grid-area: uno;
+        }
+        .img2{
+            grid-area: dos;
+        }
+        .img3{
+            grid-area: tres;
+        }
+        .img4{
+            grid-area: cuatro;
+        }
+        .img5{
+            grid-area: cinco;
+        }
+        .img6{
+            grid-area: seis;
+        }
+        
+       }
+
+    }
     </style>
 </head>
 <body class="css">
@@ -38,14 +109,28 @@
             <h3>Description</h3> 
         </header>
         <section>
-            <h3 class="subtitle">Gallery 1</h3>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
+            <h3 class="subtitle">Dragon ball</h3>            
+            <div class="imagenes">
+                <img src="images/shenlong.jpeg" alt="" class="shenlong">
+                <img src="images/Vegeta.jpeg" alt="" class="Vegeta">
+                <img src="images/logo_Goku.jpeg" alt="" class="logo_goku">
+                <img src="images/esferas_del_dragon.jpeg" alt="" class="esferas">
+                <img src="images/goku_recuperación.jpeg" alt="" class="goku">
+                <img src="images/Goku.jpeg" alt="" class="goku_rojo" >
+                <img src="images/goku_ultraInstinto.jpeg" alt="" class="ultraInstinto">
+            </div>
+        </section>
+        <section>
+            <h3 class="subtitle">Demon Slayer</h3>            
+            <div class="imgs">
+                <img src="images/douma.jpeg" alt="" class="img1">
+                <img src="images/obanai_iguro.jpeg" alt="" class="img2">
+                <img src="images/gyomei_himejima.jpg" alt="" class="img3">
+                <img src="images/shinobu.jpeg" alt="" class="img4">
+                <img src="images/nezuko.jpeg" alt="" class="img5">
+                <img src="images/sanemi_shinazuwaga.jpg" alt="" class="img6" >
+               
+            </div>
         </section>
     </main>
 
