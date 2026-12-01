@@ -79,6 +79,27 @@
 
         h4s[1].innerHTML += `<br> The first fruit is: ${fruits[0].textContent}`;
         h4s[1].innerHTML += `<br> The last fruit is: ${fruits[fruits.length-1].textContent}`;
-    </script>
+
+        //03. Get Element By Class Name 
+        const paragraphs = document.getElementsByClassName('paragraph');
+        paragraphs[0].style.backgroundColor = '#f0db4f99';
+        paragraphs[1].style.backgroundColor = '#f0db4f66';
+        paragraphs[2].style.backgroundColor = '#f0db4f33';
+
+        //4 QuerSelector | QuerySelectorAll 
+        const first = document.querySelector('.first');
+        const figures = document.querySelectorAll('.animal');
+
+        first.style.backgroundColor = '#fff9';
+
+        //Long long way
+        figures[0].style.borderRadius = '50%';
+        figures[1].style.borderRadius = '50%';
+        figures[2].style.borderRadius = '50%';
+
+        figures.forEach(element => {
+            element.style.borderRadius = '50%';
+        });
+        </script>
 </body>
 </html> 
