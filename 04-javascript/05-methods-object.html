@@ -121,25 +121,47 @@
             },
             updateHp: function(fx){
                 pkHp.textContent = `HP: ${this.hp}`;
+                pkImage.classList.remove('alive', 'dead', 'feed', 'attack');
                 pkImage.classList.add(`${this.status}`, fx);
             },
             updateStatus: function() {
-
+                setTimeout(function(){
+                    pkImage.classList.remove('animate__rubberBand', 'animate__wobble', 'animate__shakeY');
+                }, 1200);
             },
             attack: function(){
-                if(this.hp > 0){
+                if(this.hp > 25){
                     this.hp -= 25;
                     this.status = 'attack';
                     this.updateHp('animate__wobble');
+                    this.updateStatus();
+                }else{
+                    this.hp = 0;
+                    this.status = 'dead';
+                    this.updateHp = 'animate__shakeY';
+                    this.updateStatus();
                 }
             },
             feed: function(){
                 if(this.hp < 200){
                     this.hp += 25;
                     this.status = 'feed';
-                    this.updateHp('animate__bounce');
+                    this.updateHp('animate__shakeY');
+                    this.updateStatus();
                 }
-            }       
+            },
+            disableButtons: function(elm){
+                elm.style.opacity = '0.2';
+                elm.style.pointerEvents = 'none';
+                if(this.hp > 0 && this.hp < 200){
+                setTimeout(function(){
+                   btnAttack.style.opacity = '1';
+                   btnAttack.style.pointerEvents = 'all';
+                   btnFeed.style.opacity = '1';
+                   btnFeed.style.pointerEvents = 'all';
+                },1200);
+            } 
+        }    
 
         }
 
@@ -148,9 +170,11 @@
         //Events
         btnAttack.addEventListener('click', function(){
             pokemon.attack();
+            pokemon.disableButtons(this);
         });
         btnFeed.addEventListener('click', function(){
             pokemon.feed();
+            pokemon.disableButtons(this);
         });
 
     </script>
